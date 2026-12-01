@@ -202,8 +202,6 @@ python -m pip install -r requirements.txt
 streamlit run Home.py
 ```
 
-Open **http://localhost:8501** in your browser.
-
 On Windows, activate the virtual environment using:
 
 ```bash
